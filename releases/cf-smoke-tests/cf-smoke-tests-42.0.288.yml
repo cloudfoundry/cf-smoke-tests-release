@@ -1,0 +1,53 @@
+name: cf-smoke-tests
+version: 42.0.288
+commit_hash: e37bb8e
+uncommitted_changes: false
+jobs:
+- name: smoke_tests
+  version: a1d177d439717c3ea20f58552b27594e7a274df7c2a5d7438aead31568e5f202
+  fingerprint: a1d177d439717c3ea20f58552b27594e7a274df7c2a5d7438aead31568e5f202
+  sha1: sha256:bd778c1950a10afa197ea3f7a851dacecbd0e169d441aca1123737a68c3cd2c8
+  packages:
+  - golang-1-linux
+  - smoke_tests
+- name: smoke_tests_windows
+  version: d804fc7bcbe0087d252995a13f19f5bf04c92e5b032411e9e45d84c7248aacbd
+  fingerprint: d804fc7bcbe0087d252995a13f19f5bf04c92e5b032411e9e45d84c7248aacbd
+  sha1: sha256:7e7aeab090198bbc48ffc0215e16e5514f2b162d2ce69982a07575ca530183b7
+  packages:
+  - golang-1-windows
+  - cf_cli_windows
+  - smoke_tests_windows
+packages:
+- name: cf_cli_windows
+  version: d41fed70ee083bc2e93b59ced14a53d9700f68c89c20930b04e26e7acebb622f
+  fingerprint: d41fed70ee083bc2e93b59ced14a53d9700f68c89c20930b04e26e7acebb622f
+  sha1: sha256:95b745d038e42ef331abdcdc15676d52de1a0f0d6e236ed07947df2276421d50
+  dependencies: []
+- name: golang-1-linux
+  version: a4b9691a812fb7d4d176d4e4f8c781a9eb2184b10c63cb78d6ad113ade19d2dc
+  fingerprint: a4b9691a812fb7d4d176d4e4f8c781a9eb2184b10c63cb78d6ad113ade19d2dc
+  sha1: sha256:ea489c35e1657d92b45f3f2419e192afab05b7ee0fbbef9a02bd569350fa9f82
+  dependencies: []
+- name: golang-1-windows
+  version: d2a4edbe77fe780f0dc11eec531d57e6218220db9d69fb59a31356ba94ef3843
+  fingerprint: d2a4edbe77fe780f0dc11eec531d57e6218220db9d69fb59a31356ba94ef3843
+  sha1: sha256:ea31af21908748ea12d1a6f1cbbcc1134e89dfb0b4d0ebe669f50383202ef013
+  dependencies: []
+- name: smoke_tests
+  version: f04cbc8384354cdd9b8258f62d4922b74860a3ec9c574699a279dc597a32a806
+  fingerprint: f04cbc8384354cdd9b8258f62d4922b74860a3ec9c574699a279dc597a32a806
+  sha1: sha256:3739ea4f32ca470707917bb233228fcdacbdf9601067c4d154728b4dc868ecda
+  dependencies:
+  - golang-1-linux
+- name: smoke_tests_windows
+  version: 3b084b31b19e3b2baab3fcf826545580e68d2b3ae5aa8d4bf056905e50ad8093
+  fingerprint: 3b084b31b19e3b2baab3fcf826545580e68d2b3ae5aa8d4bf056905e50ad8093
+  sha1: sha256:adaacdbac88e47c13ebe773538152b3c0f287b1a2173ec0a7a09f497f81fc3e4
+  dependencies:
+  - golang-1-windows
+license:
+  version: 9f36cb7e1d85cafcd01133207da29d6dc658f7c98b6f1dd1f8630702a4e03964
+  fingerprint: 9f36cb7e1d85cafcd01133207da29d6dc658f7c98b6f1dd1f8630702a4e03964
+  sha1: sha256:b45d9bbd8436f2415fc36b7d0ef3224fc5214c8c54939710c28d97934d64bd82
+no_compression: false

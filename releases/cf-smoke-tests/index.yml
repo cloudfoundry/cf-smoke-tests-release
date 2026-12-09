@@ -723,6 +723,8 @@ builds:
     version: 42.0.38
   bf50c65a-5407-443a-4149-5559ae6fb16d:
     version: 42.0.20
+  bf9b5978-9573-46fd-6e5e-92ece0eb28bf:
+    version: 42.0.288
   c00ce11b-0668-4e22-6eaa-a5d4b717446e:
     version: 40.0.111
   c14b25b6-fd68-4a82-4a82-d997ba8fc141:
